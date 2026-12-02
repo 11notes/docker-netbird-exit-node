@@ -2,8 +2,8 @@
 # ║                       SETUP                         ║
 # ╚═════════════════════════════════════════════════════╝
 # GLOBAL
-  ARG APP_UID= \
-      APP_GID= \
+  ARG APP_UID=1000 \
+      APP_GID=1000 \
       BUILD_SRC=netbirdio/netbird.git \
       BUILD_ROOT="/go/netbird/client" \
       APP_GO_VERSION=

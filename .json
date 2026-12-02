@@ -17,5 +17,7 @@
         "netbirdio/netbird"
       ]
     }
-  }
+  },
+  "unraid": true,
+  "nobody": true
 }
